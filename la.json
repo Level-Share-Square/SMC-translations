@@ -32,6 +32,7 @@
                 "edit": "Fabrica",
                 "remove": "Remove",
                 "detach": "Absolve",
+                "join": "[!]Join",
                 "exit": "Exi",
                 "editor": "Fabrica",
                 "click-configure": "Pulsa ut configuretur",
@@ -57,11 +58,13 @@
                 "sec": "[!]sec.",
                 "ago": "abhinc",
                 "just-now": "Nunc",
-                "notation": "{0} {1}"
+                "notation": "{0} {1}",
+                "infinite": "[!]infinite"
             },
             "words": {
                 "keyboard": "claviatura",
                 "controller": "moderator lusoris",
+                "system": "[!]system",
                 "language": "lingua",
                 "characters": "litterae",
                 "style": "[!]style",
@@ -106,6 +109,7 @@
                 "hotkey": "clavis ardens",
                 "place": "pone",
                 "erase": "dele",
+                "recommended": "[!]recommended",
                 "layers": {
                     "one": "stratum",
                     "other": "strata"
@@ -301,16 +305,28 @@
                 "survival-snake": "[!]Survival Snake",
                 "titlegrams": "[!]Titlegrams",
                 "shooting-stars": "[!]Shootin' Stars",
-                "fruit-sorter": "[!]Fruit Sorter"
+                "fruit-sorter": "[!]Fruit Sorter",
+                "on-the-fence": "[!]On the Fence"
             },
             "labels": {
                 "pick-minigame": "[!]PICK A MINIGAME",
                 "leaderboard": "[!]Leaderboard",
+                "monthly": "[!]Monthly",
+                "all-time": "[!]All-time",
+                "new-high-score": "[!]New high score!",
+                "default-controls": "[!]Default controls",
+                "game-mode": "[!]Game mode",
+                "singleplayer": "[!]Singleplayer",
+                "multiplayer-versus": "[!]Multiplayer versus",
+                "join-public-lobby": "[!]Join public lobby",
+                "join-private-lobby": "[!]Join private lobby",
+                "room-name-min-char": "[!]Room name needs to be at least 3 characters.",
                 "find-me": "[!]Find me!",
                 "jump-to-start": "[!]Press jump to start!",
                 "jump-key-held": "[!]The game holds the jump key automatically for you.",
                 "winds-warning": "[!]Warning\nStrong winds incoming!",
                 "survival-snake-controls": "[!]Move the Snake with: {0} {1} {2} {3}\nWalk left/right: {4} {5}   Jump: {6}   Run: {7}",
+                "survival-snake-controls-mobile": "[!]Control Mario with the D-Pad, and the Snake with the buttons on-screen.",
                 "reveal-a-letter": "[!]Reveal a letter",
                 "all-rounds-cleared": "[!]All rounds cleared!",
                 "shooting-stars-controls-header": "[!]Capture as many Shooting Stars as you can!",
@@ -323,18 +339,32 @@
                 "fruit-sorter-controls": "[!]Sort all of the fruits by rotating the Arrow Cloud!",
                 "speed-up": "[!]Speed up!",
                 "maximum-speed-reached": "[!]Maximum speed reached!!\nYou're a star!",
-                "keep-it-going": "[!]Keep it going!"
+                "keep-it-going": "[!]Keep it going!",
+                "survive-as-long": "[!]Survive for as long as you can!",
+                "least-deaths-wins": "[!]Player with the least deaths wins!",
+                "has-been-eliminated": "[!]{0} has been eliminated!",
+                "has-lost-connection": "[!]{0} has lost connection.",
+                "is-the-winner": "[!]{0} is the winner!",
+                "are-the-winners": "[!]{0} are the winners!",
+                "its-a-tie": "[!]It's a tie!",
+                "peer-chat": "[!]Enable peer chat"
             },
             "text": {
                 "no-special-options": "[!]No special options",
                 "no-leaderboard-available": "[!]This minigame does not have a leaderboard.",
                 "lss-login-leaderboard-notice": "[!]Note: you need to log into a Level Share Square-account to synchronize your scores with the leaderboards.",
+                "out-of-date-notice": "[!]Note: your game is out of date. You need to update to the latest version to submit scores to the leaderboards.",
                 "mg-desc-boo-busters": "[!]Every round, a Boo with a different expression is hiding amongst the crowd.\n\nhow many can you find before the timer runs out?",
                 "mg-desc-combo-stomper": "[!]Put your stomping-skill to the test! Stomp as many enemies as you can without touching the ground.\n\nIf you land, the game ends.",
                 "mg-desc-survival-snake": "[!]A classic game of Snake with a twist: you also need to keep Mario on it!\n\nPick up some Power-ups along the way, as they can help you achieve a higher score.",
                 "mg-desc-titlegrams": "[!]The environment hints to a specific word!\n\nCan you spell all 36 words using the Title Screen letters?\n\nNote: this minigame uses English words.",
                 "mg-desc-shooting-stars": "[!]See a shooting star? Make a photo, quick!\n\nBut don't take any pictures of other stuff zooming by!",
-                "mg-desc-fruit-sorter": "[!]Help out the Piantas sort their fruit!\n\nPosition the Arrow Cloud so fruits go into the correct basket."
+                "mg-desc-fruit-sorter": "[!]Help out the Piantas sort their fruit!\n\nPosition the Arrow Cloud so fruits go into the correct basket.",
+                "mg-desc-on-the-fence": "[!]Try to stay alive for as long as you can by moving around the net - sometimes you'll have to switch sides to survive!\n\nSupports multiple players!",
+                "on-the-fence-multiplayer-modes": "[!]Last Mario standing|Least deaths",
+                "updated-gamemode": "[!]Updated gamemode to {0}.",
+                "updated-round-duration": "[!]Updated round duration to {0} {1}.",
+                "peer-chat-mode": "[!]Peer chat is now disabled. The host can still send messages.|Peer chat is now enabled."
             }
         },
         "toolbar": {
@@ -1245,13 +1275,15 @@
                 },
                 "buttons": {
                     "warp-type": "[scale=0.75]Genus itineris muta[/scale]",
+                    "set-checkpoint": "[!]Set Checkpoint",
                     "reset-warp-toggle": "Scaenam hanc instaura cum intratur"
                 },
                 "tooltips": {
                     "warp-name-tips": "Da {0} nomen, ut {1} facile agnovisse possis.",
                     "destination-own-layer": "Stratum in quo destinatio est, sicut stratum in quo tegulae resque sunt.\nCum tubis, lusor in hoc strato est dum animatio fit.",
                     "destination-output-layer": "Hoc est stratum in quo lusor ponetur cum animatio itineris perficit et lusor regimen recipit.",
-                    "entryway-layer": "Stratum in quo ostium est, sicut stratum in quo tegulae resque sunt. lusor in hoc strato est dum animatio intrandi fit."
+                    "entryway-layer": "Stratum in quo ostium est, sicut stratum in quo tegulae resque sunt. lusor in hoc strato est dum animatio intrandi fit.",
+                    "set-checkpoint": "[!]Automatically sets a checkpoint at this destination once it has been warped to."
                 }
             },
             "music": {
@@ -1522,9 +1554,9 @@
                 },
                 "red-coin-ring": {
                     "progressive-mushroom": "Magnus fungus progressivus",
-                    "progressive-mushroom-info": "Anulus magnum fungum dat si lusor parvus est.",
+                    "progressive-mushroom-info": "[!]Instead of rewarding the assigned item, a Super Mushroom is given if the player is small.",
                     "progressive-oneup": "Vitae fungus progressivus",
-                    "progressive-oneup-info": "Anulus fungum vitae dat si lusor potestatem meliorem habet.",
+                    "progressive-oneup-info": "[!]Instead of rewarding the assigned item, a 1-UP Mushroom is given instead when the player has a high-tier power-up.",
                     "ring-id-info": "Si multi anuli nummorum rubrorum in eadem scaena et quisque collectionem nummorum habet, hoc eos discernere potest.\n[sub]Nota bene: Nummi rubri habere ID idem in indecis eorum debent.[/sub]",
                     "ring-id-info-coin": "ID anuli ad quem hic nummus pertinet.\n[sub]Modo statue si multi anuli in eadem scaena sunt.[/sub]"
                 },
@@ -1687,6 +1719,9 @@
                 "recorder-settings": "Optiones captoris pellicularum in ludo",
                 "in-game-username": "Nomen in ludo",
                 "in-game-username-colour": "Color nominis",
+                "normal-particles": "[!]Default",
+                "reduced-particles": "[!]Reduced",
+                "minimal-particles": "[!]Minimal",
                 "fullscreen-scaling": "Amplitudo scrinii distenti",
                 "fill-screen": "Exple scrinium",
                 "perfect-resolution": "Subtilitas perfecta",
@@ -1711,7 +1746,7 @@
                 "recorder-settings": "Optiones captoris pellicularum",
                 "mobile-controls-settings": "Optiones moderandi Mobile",
                 "frame-skip": "Neglegere imaginum",
-                "reduced-particles": "Particulae minoratae",
+                "amount-of-particles": "[!]Amount of particles",
                 "record-audio": "Contine sonos in pellicula",
                 "record-download": "Autodeduc pelliculam",
                 "enable-mobile-controls": "Habilta moderandum Mobile",
@@ -1738,7 +1773,7 @@
                 "account-settings": "Optiones inscriptionis LSS",
                 "accessibility-options": "Optiones accessibilitatis",
                 "frame-skip": "Neglege imagos cum celeritas ludi est tarda ut tardescendum prohibeat.\n[scale=0.75][color=#CCCCCC]Nota bene: in celeritate tardissima, problemae collisionis fieri possunt. Sine neglegendo imaginum, ludo tardescet sub 60 FPS.[/color][/scale=0.75]",
-                "reduced-particles": "Compelle terminum severiorem particulis ut tardescere minoretur."
+                "reduced-particles": "[!]Reduced: Enforce a stricter limit on particles to reduce lag.\nMinimal: Prevent creation of most cosmetic particles."
             }
         },
         "themes": {
@@ -2116,7 +2151,26 @@
                 "double-tap-sprite": "Pulsa bis rem ut eam mutes.",
                 "cursor-modes-mobile": "Utere botonibus infra ut muris modum permutet."
             },
+            "networking": {
+                "connecting": "[!]Connecting...",
+                "multiplayer-welcome": "[!]Welcome to the multiplayer menu!",
+                "server-connection-failed": "[!]Couldn't connect to server, try again later.",
+                "lost-connection": "[!]Lost connection to the lobby, so the game has ended.",
+                "lost-host-connection": "[!]The host lost connection, so the game has ended.",
+                "waiting-for-players": "[!]Waiting for players",
+                "room-code": "[!]Room code:",
+                "joined-the-room": "[!]{0} joined the room",
+                "left-the-room": "[!]{0} left the room",
+                "press-enter-to-begin": "[!]Press enter to begin!",
+                "press-start-to-begin": "[!]Press start to begin!",
+                "press-arrow-to-begin": "[!]Press ▶️ to begin!",
+                "waiting-for-host": "[!]Waiting for host to start",
+                "tap-to-chat": "[!]Tap here to chat",
+                "send-message": "[!]Send message"
+            },
             "other-notifs": {
+                "update-available-desktop": "[!]A new update is available ({0})! Update the game on the Itch App or download the latest version.",
+                "update-available-mobile": "[!]A new update is available ({0})! Update the game by installing the latest version through our Itch page.",
                 "recording-ready": "Pellicula parata est. Velisne eam deducere?",
                 "download-level-backup-prompt-1": "Velisne deducere hoc spectaculum ad systemam plicarum ut in tutum reponatur?",
                 "download-level-backup-prompt-2": "Has monitiones mutare potes in optionibus tuti.",

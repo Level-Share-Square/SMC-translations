@@ -32,6 +32,7 @@
                 "edit": "Modifier",
                 "remove": "Supprimer",
                 "detach": "Détacher",
+                "join": "[!]Join",
                 "exit": "Quitter",
                 "editor": "Éditeur",
                 "click-configure": "Clique pour configurer",
@@ -61,11 +62,13 @@
                 "sec": "s",
                 "ago": "il y a",
                 "just-now": "À l'instant",
-                "notation": "{1} {0}"
+                "notation": "{1} {0}",
+                "infinite": "[!]infinite"
             },
             "words": {
                 "keyboard": "clavier",
                 "controller": "manette de jeu",
+                "system": "[!]system",
                 "language": "langue",
                 "characters": "caractères",
                 "style": "style",
@@ -110,6 +113,7 @@
                 "hotkey": "combo",
                 "place": "placer",
                 "erase": "effacer",
+                "recommended": "[!]recommended",
                 "layers": {
                     "one": "couche",
                     "other": "couches",
@@ -317,16 +321,28 @@
                 "survival-snake": "Survie Reptilienne",
                 "titlegrams": "Épeler",
                 "shooting-stars": "Étoiles filantes",
-                "fruit-sorter": "Sorteur de Fruits"
+                "fruit-sorter": "Sorteur de Fruits",
+                "on-the-fence": "[!]On the Fence"
             },
             "labels": {
                 "pick-minigame": "CHOISIS UN MINI-JEU",
                 "leaderboard": "Classement",
+                "monthly": "[!]Monthly",
+                "all-time": "[!]All-time",
+                "new-high-score": "[!]New high score!",
+                "default-controls": "[!]Default controls",
+                "game-mode": "[!]Game mode",
+                "singleplayer": "[!]Singleplayer",
+                "multiplayer-versus": "[!]Multiplayer versus",
+                "join-public-lobby": "[!]Join public lobby",
+                "join-private-lobby": "[!]Join private lobby",
+                "room-name-min-char": "[!]Room name needs to be at least 3 characters.",
                 "find-me": "Trouve-moi !",
                 "jump-to-start": "Appuie sur sauter pour commencer !",
                 "jump-key-held": "Le jeu maintient automatiquement la touche de saut enfoncée pour toi.",
                 "winds-warning": "Attention\nVents violents en vue !",
                 "survival-snake-controls": "Déplacer le serpent avec : {0} {1} {2} {3}\nGauche/droit: {4} {5}   Sauter: {6}   Courir: {7}",
+                "survival-snake-controls-mobile": "[!]Control Mario with the D-Pad, and the Snake with the buttons on-screen.",
                 "reveal-a-letter": "Dévoiler une lettre",
                 "all-rounds-cleared": "Parties terminées !",
                 "shooting-stars-controls-header": "Capture autant d'étoiles filantes que possible !",
@@ -339,18 +355,32 @@
                 "fruit-sorter-controls": "Trie tous les fruits en faisant tourner le Nouage Flèche !",
                 "speed-up": "Accélère !",
                 "maximum-speed-reached": "Vitesse maximale atteinte !\nTu es formidable !",
-                "keep-it-going": "Continue comme ça !"
+                "keep-it-going": "Continue comme ça !",
+                "survive-as-long": "[!]Survive for as long as you can!",
+                "least-deaths-wins": "[!]Player with the least deaths wins!",
+                "has-been-eliminated": "[!]{0} has been eliminated!",
+                "has-lost-connection": "[!]{0} has lost connection.",
+                "is-the-winner": "[!]{0} is the winner!",
+                "are-the-winners": "[!]{0} are the winners!",
+                "its-a-tie": "[!]It's a tie!",
+                "peer-chat": "[!]Enable peer chat"
             },
             "text": {
                 "no-special-options": "Aucune option spéciale",
                 "no-leaderboard-available": "Ce mini-jeu ne dispose pas de classement.",
                 "lss-login-leaderboard-notice": "Remarque : tu dois te connecter à un compte Level Share Square pour synchroniser tes scores avec les classements.",
+                "out-of-date-notice": "[!]Note: your game is out of date. You need to update to the latest version to submit scores to the leaderboards.",
                 "mg-desc-boo-busters": "À chaque partie, un Boo avec une expression différente se cache parmi la foule.\n\nCombien en trouveras-tu avant la fin du temps imparti ?",
                 "mg-desc-combo-stomper": "Mets tes talents de piétineur à l'épreuve ! Écrase autant d'ennemis que possible sans toucher le sol.\n\nSi tu atterris, la partie se termine.",
                 "mg-desc-survival-snake": "Un jeu classique de Snake avec une petite touche d'originalité : tu dois aussi faire en sorte que Mario reste sur le serpent !\n\nN'hésite pas à ramasser des bonus en cours de route, car ils peuvent t'aider à obtenir un meilleur score.",
                 "mg-desc-titlegrams": "Le contexte laisse deviner un mot précis !\n\nPeux-tu épeler les 36 mots en utilisant les lettres de l'écran de titre ?\n\nRemarque : ce mini-jeu utilise des mots anglais.",
                 "mg-desc-shooting-stars": "Tu as vu une étoile filante ? Prends vite une photo !\n\nMais ne prends pas de photos d'autres choses qui filent à toute vitesse !",
-                "mg-desc-fruit-sorter": "Aide les Piantas à trier leurs fruits !\n\nPlace le Nouage Flèche de manière à ce que les fruits tombent dans le bon panier."
+                "mg-desc-fruit-sorter": "Aide les Piantas à trier leurs fruits !\n\nPlace le Nouage Flèche de manière à ce que les fruits tombent dans le bon panier.",
+                "mg-desc-on-the-fence": "[!]Try to stay alive for as long as you can by moving around the net - sometimes you'll have to switch sides to survive!\n\nSupports multiple players!",
+                "on-the-fence-multiplayer-modes": "[!]Last Mario Standing|Least Deaths",
+                "updated-gamemode": "[!]Updated gamemode to {0}.",
+                "updated-round-duration": "[!]Updated round duration to {0} {1}.",
+                "peer-chat-mode": "[!]Peer chat is now disabled. The host can still send messages.|Peer chat is now enabled."
             }
         },
         "toolbar": {
@@ -1261,13 +1291,15 @@
                 },
                 "buttons": {
                     "warp-type": "[scale=0.75]Modifier le type de téléportation[/scale]",
+                    "set-checkpoint": "[!]Set Checkpoint",
                     "reset-warp-toggle": "Réinitialiser la carte actuelle à l'entrée"
                 },
                 "tooltips": {
                     "warp-name-tips": "Donne à ce {0} un nom de ton choix. Cela va te permettre d'identifier facilement les différents {1}.",
                     "destination-own-layer": "La couche sur laquelle se trouve la destination, comme les blocs et les objets sur une couche.\nAvec les tuyaux, le joueur sera sur cette couche pendant l'animation.",
                     "destination-output-layer": "Cette couche est celle sur laquelle le joueur sera placé une fois que l'animation de téléportation sera terminée et qu'il aura repris le contrôle.",
-                    "entryway-layer": "La couche sur laquelle se trouve l'entrée, comme les tuiles et les objets sur une couche. Le joueur sera sur cette couche pendant l'animation d'entrée."
+                    "entryway-layer": "La couche sur laquelle se trouve l'entrée, comme les tuiles et les objets sur une couche. Le joueur sera sur cette couche pendant l'animation d'entrée.",
+                    "set-checkpoint": "[!]Automatically sets a checkpoint at this destination once it has been warped to."
                 }
             },
             "music": {
@@ -1703,6 +1735,9 @@
                 "recorder-settings": "Options de l'enregistreur",
                 "in-game-username": "Nom dans le jeu",
                 "in-game-username-colour": "Couleur du nom",
+                "normal-particles": "[!]Default",
+                "reduced-particles": "[!]Reduced",
+                "minimal-particles": "[!]Minimal",
                 "fullscreen-scaling": "Dimensionnement du plein écran",
                 "fill-screen": "Écran de remplissage",
                 "perfect-resolution": "Résolution parfaite",
@@ -1727,7 +1762,7 @@
                 "recorder-settings": "Paramètres de l'enregistreur",
                 "mobile-controls-settings": "Commandes sur mobile",
                 "frame-skip": "Frameskipping (saut de cadre)",
-                "reduced-particles": "Particules réduites",
+                "amount-of-particles": "[!]Amount of particles",
                 "record-audio": "Inclure l'audio dans l'enregistrement",
                 "record-download": "Téléchargement automatique de l'enregistrement",
                 "enable-mobile-controls": "Activer les commandes mobiles",
@@ -1754,7 +1789,7 @@
                 "account-settings": "Paramètres du compte LSS",
                 "accessibility-options": "Options d'accessibilité",
                 "frame-skip": "Sauter des cadres lorsque le taux de rafraîchissement est faible afin d'éviter les ralentissements.\n[scale=0.75][color=#CCCCCC]Note : à des taux de fréquences d'images très bas, des problèmes de collision peuvent commencer à se produire. Sans le frameskipping, un ralentissement se produira en dessous de 60 FPS.[/color][/scale=0.75]",
-                "reduced-particles": "Appliquer une limite plus stricte pour les particules avec physique (32 au lieu de 128)"
+                "reduced-particles": "[!]Reduced: Enforce a stricter limit on particles to reduce lag.\nMinimal: Prevent creation of most cosmetic particles."
             }
         },
         "themes": {
@@ -2132,7 +2167,26 @@
                 "double-tap-sprite": "Appuye deux fois sur un sprite pour le modifier.",
                 "cursor-modes-mobile": "Utilise les boutons ci-dessous pour changer les modes du curseur."
             },
+            "networking": {
+                "connecting": "[!]Connecting...",
+                "multiplayer-welcome": "[!]Welcome to the multiplayer menu!",
+                "server-connection-failed": "[!]Couldn't connect to server, try again later.",
+                "lost-connection": "[!]Lost connection to the lobby, so the game has ended.",
+                "lost-host-connection": "[!]The host lost connection, so the game has ended.",
+                "waiting-for-players": "[!]Waiting for players",
+                "room-code": "[!]Room code:",
+                "joined-the-room": "[!]{0} joined the room",
+                "left-the-room": "[!]{0} left the room",
+                "press-enter-to-begin": "[!]Press enter to begin!",
+                "press-start-to-begin": "[!]Press start to begin!",
+                "press-arrow-to-begin": "[!]Press ▶️ to begin!",
+                "waiting-for-host": "[!]Waiting for host to start",
+                "tap-to-chat": "[!]Tap here to chat",
+                "send-message": "[!]Send message"
+            },
             "other-notifs": {
+                "update-available-desktop": "[!]A new update is available ({0})! Update the game on the Itch App or download the latest version.",
+                "update-available-mobile": "[!]A new update is available ({0})! Update the game by installing the latest version through our Itch page.",
                 "recording-ready": "L'enregistrement est prêt. Télécharger la vidéo ?",
                 "download-level-backup-prompt-1": "As-tu envie de télécharger ce niveau sur ton ordinateur pour l'avoir en sauvegarde ?",
                 "download-level-backup-prompt-2": "Tu peux modifier ces messages dans les paramètres de la sauvegarde.",

@@ -32,6 +32,7 @@
                 "edit": "Bewerken",
                 "remove": "Weghalen",
                 "detach": "Loskoppelen",
+                "join": "Deelnemen",
                 "exit": "Verlaten",
                 "editor": "Editor",
                 "click-configure": "Klik om te configureren",
@@ -57,11 +58,13 @@
                 "sec": "sec.",
                 "ago": "geleden",
                 "just-now": "Zojuist",
-                "notation": "{0} {1}"
+                "notation": "{0} {1}",
+                "infinite": "Oneindig"
             },
             "words": {
                 "keyboard": "toetsenbord",
                 "controller": "controller",
+                "system": "systeem",
                 "language": "taal",
                 "characters": "karakters",
                 "style": "stijl",
@@ -106,6 +109,7 @@
                 "hotkey": "sneltoets",
                 "place": "plaatsen",
                 "erase": "wissen",
+                "recommended": "aanbevolen",
                 "layers": {
                     "one": "laag",
                     "other": "lagen"
@@ -301,16 +305,28 @@
                 "survival-snake": "Survival Snake",
                 "titlegrams": "Titelgrammen",
                 "shooting-stars": "Sterrenspotter",
-                "fruit-sorter": "Fruitsorteerder"
+                "fruit-sorter": "Fruitsorteerder",
+                "on-the-fence": "Hekwerkpaniek"
             },
             "labels": {
                 "pick-minigame": "KIES EEN MINIGAME",
                 "leaderboard": "Scorebord",
+                "monthly": "Maandelijks",
+                "all-time": "Alles",
+                "new-high-score": "Nieuwe high score!",
+                "default-controls": "Standaard controls",
+                "game-mode": "Game modus",
+                "singleplayer": "Singleplayer",
+                "multiplayer-versus": "Multiplayer versus",
+                "join-public-lobby": "Deelnemen aan publieke lobby",
+                "join-private-lobby": "Deelnemen aan privé-lobby",
+                "room-name-min-char": "Room-naam moet minstens 3 karakters hebben.",
                 "find-me": "Vind mij!",
                 "jump-to-start": "Spring om te beginnen!",
                 "jump-key-held": "Het spel houdt de sprong-toets automatisch voor je ingedrukt.",
                 "winds-warning": "Let op\nSterke wind in aantocht!",
                 "survival-snake-controls": "Beweeg de Slang met: {0} {1} {2} {3}\nLoop links/rechts: {4} {5}   Springen: {6}   Rennen: {7}",
+                "survival-snake-controls-mobile": "Beweeg Mario met de D-Pad, en de Slang met de knoppen op het scherm.",
                 "reveal-a-letter": "Onthul een letter",
                 "all-rounds-cleared": "Je hebt alle rondes gehaald!",
                 "shooting-stars-controls-header": "Fotografeer zoveel mogelijk vallende sterren als je kan!",
@@ -323,18 +339,32 @@
                 "fruit-sorter-controls": "Sorteer al het fruit door de Pijlwolk te draaien!",
                 "speed-up": "Het wordt sneller!",
                 "maximum-speed-reached": "Maximum snelheid gehaald!!\nOngelooflijk!",
-                "keep-it-going": "Ga zo door!"
+                "keep-it-going": "Ga zo door!",
+                "survive-as-long": "Overleef zolang als je kan!",
+                "least-deaths-wins": "Speler die het minst af is wint!",
+                "has-been-eliminated": "{0} is uitgeschakeld!",
+                "has-lost-connection": "{0} heeft de verbinding verloren.",
+                "is-the-winner": "{0} is de winnaar!",
+                "are-the-winners": "{0} zijn de winnaars!",
+                "its-a-tie": "Het is gelijkspel!",
+                "peer-chat": "Schakel peer chat in"
             },
             "text": {
                 "no-special-options": "Geen speciale opties",
                 "no-leaderboard-available": "Deze minigame heeft geen scorebord.",
                 "lss-login-leaderboard-notice": "Let op: je moet ingelogd zijn met een Level Share Square-account om je scores te synchroniseren.",
+                "out-of-date-notice": "Let op: je game is niet meer up-to-date. Je moet je spel updaten om in aanmerking to komen voor de scoreborden.",
                 "mg-desc-boo-busters": "Elke ronde, een Boo met een unieke emotie verstopt zich tussen de menigte.\n\nHoeveel kan je vinden voordat de tijd op is?",
                 "mg-desc-combo-stomper": "Zet je stamp-skills op de proef! Spring op zoveel mogelijk vijanden zonder de grond te raken.\n\nAls je op de grond valt, ben je af.",
                 "mg-desc-survival-snake": "De klassieke Snake (Slang) spel, met een twist: je moet ook Mario overeind houden!\n\nPower-ups helpen je om een hogere score te krijgen.",
                 "mg-desc-titlegrams": "De omgeving duidt aan op een specifiek woord!\n\nKan je alle 36 woorden spellen met de Titelscherm-letters?\n\nLet op: deze minigame gebruikt Engelse woorden.",
                 "mg-desc-shooting-stars": "Zie je een vallende ster? Maak snel een foto!\n\nMaar maak geen foto van andere sprites die voorbij vliegen!",
-                "mg-desc-fruit-sorter": "Help de Piantas met het sorteren van hun fruit!\n\nDraai de Pijlwolk zodat het fruit in de juiste manden vallen."
+                "mg-desc-fruit-sorter": "Help de Piantas met het sorteren van hun fruit!\n\nDraai de Pijlwolk zodat het fruit in de juiste manden vallen.",
+                "mg-desc-on-the-fence": "Probeer zo lang mogelijk je ondergang te vermijden door je te verplaatsen via het hek - je zult er wel eens doorheen moeten gaan!\n\nKan je samen spelen!",
+                "on-the-fence-multiplayer-modes": "Laatste overlevende Mario|Minst af gaan",
+                "updated-gamemode": "Gamemode is gewijzigd naar {0}.",
+                "updated-round-duration": "Speltijd veranderd naar {0} {1}.",
+                "peer-chat-mode": "Peer chat is nu uitgeschakeld. De host kan nog steeds berichten verzenden.|Peer chat is nu ingeschakeld."
             }
         },
         "toolbar": {
@@ -1245,13 +1275,15 @@
                 },
                 "buttons": {
                     "warp-type": "[scale=0.75]Bewerk warp type[/scale]",
+                    "set-checkpoint": "Zet Checkpoint",
                     "reset-warp-toggle": "Reset huidige map bij entree"
                 },
                 "tooltips": {
                     "warp-name-tips": "Verzin een naam voor deze {0}. Dit zal het mogelijk maken om verschillende {1} makelijk te identificeren.",
                     "destination-own-layer": "De laag van de bestemming, net zoals hoe tegels en objecten op lagen zitten.\nAls de speler uit een buis komt, zijn ze tijdelijk (onderop) de laag van de bestemming.",
                     "destination-output-layer": "Nadat de warp-animatie compleet is en de speler weer controle in handen heeft, zal de speler naar deze laag gaan",
-                    "entryway-layer": "De laag van het entree-punt, net zoals hoe tegels en objecten op lagen zitten. Als de speler het entree-punt in gaat, is de speler tijdelijk op deze laag."
+                    "entryway-layer": "De laag van het entree-punt, net zoals hoe tegels en objecten op lagen zitten. Als de speler het entree-punt in gaat, is de speler tijdelijk op deze laag.",
+                    "set-checkpoint": "Laat deze bestemming als een checkpoint fungeren zodra de speler ernaartoe warpt."
                 }
             },
             "music": {
@@ -1687,6 +1719,9 @@
                 "recorder-settings": "Spel opname instellingen",
                 "in-game-username": "Spel gebruikersnaam",
                 "in-game-username-colour": "Gebruikersnaam kleur",
+                "normal-particles": "Standaard",
+                "reduced-particles": "Minder",
+                "minimal-particles": "Minimaal",
                 "fullscreen-scaling": "[scale=0.5]Schalen op volledig scherm[/scale]",
                 "fill-screen": "Scherm vullen",
                 "perfect-resolution": "Perfecte resolutie",
@@ -1711,7 +1746,7 @@
                 "recorder-settings": "Opname-instellingen",
                 "mobile-controls-settings": "Mobiele controls",
                 "frame-skip": "Frames overslaan",
-                "reduced-particles": "Minder particles",
+                "amount-of-particles": "Aantal particles",
                 "record-audio": "Neem ook geluid op",
                 "record-download": "Auto-download opname",
                 "enable-mobile-controls": "Schakel mobiele controls in",
@@ -1738,7 +1773,7 @@
                 "account-settings": "LSS-account verbindingen",
                 "accessibility-options": "Toegankelijkheids opties",
                 "frame-skip": "Sla frames over wanneer de framesnelheid laag is, om vertraging tegen te gaan.\n[scale=0.75][color=#CCCCCC]Let op: bij erg lage framesnelheden kunnen problemen met botsingen voortdoen. Als deze optie uit is, is 60 FPS de minimum-framesnelheid.[/color][/scale=0.75]",
-                "reduced-particles": "Hanteer een stricter limiet voor particles, om lag te veel mogelijk te voorkomen."
+                "reduced-particles": "Minder: Hanteer een stricter limiet voor particles, om lag tegen te gaan.\nMinimaal: Voorkomt dat de meeste particles uberhaupt gemaakt worden."
             }
         },
         "themes": {
@@ -2116,7 +2151,26 @@
                 "double-tap-sprite": "Dubbeltik op een sprite om het te bewerken.",
                 "cursor-modes-mobile": "Gebruik de knoppen onderaan om de cursor-modus te veranderen."
             },
+            "networking": {
+                "connecting": "Verbinden...",
+                "multiplayer-welcome": "Welkom bij het multiplayer menu!",
+                "server-connection-failed": "Kan niet verbinden met de server, probeer later opnieuw.",
+                "lost-connection": "De verbindingen met de lobby is verloren, dus de game is beëindigd.",
+                "lost-host-connection": "De host heeft de verbinding verloren, dus de game is beëindigd.",
+                "waiting-for-players": "Wachten op spelers",
+                "room-code": "Room-code:",
+                "joined-the-room": "{0} komt de room binnen",
+                "left-the-room": "{0} heeft de room verlaten",
+                "press-enter-to-begin": "Druk op enter om te beginnen!",
+                "press-start-to-begin": "Druk op start om te beginnen!",
+                "press-arrow-to-begin": "Druk op ▶️ om te beginnen!",
+                "waiting-for-host": "Wachten tot de host start",
+                "tap-to-chat": "Tik hier om te chatten",
+                "send-message": "Bericht versturen"
+            },
             "other-notifs": {
+                "update-available-desktop": "Een nieuwe update is beschikbaar ({0})! Update via the Itch App, of download the nieuwe versie handmatig.",
+                "update-available-mobile": "Een nieuwe update is beschikbaar ({0})! Update het spel door de nieuwste versie te downloaded via onze Itch-pagina.",
                 "recording-ready": "De opname is klaar. Wil je deze downloaden?",
                 "download-level-backup-prompt-1": "Wil je dit level downloaden naar je lokale systeem als back-up?",
                 "download-level-backup-prompt-2": "Je kan deze herinningen wijzigen in de back-up instellingen.",
